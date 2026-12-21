@@ -1,28 +1,89 @@
-# Complementary Persona Skill（互补型 Agent 人格挖掘与原声蒸馏）
+# Complementary Persona Skill
+**互补型 Agent 人格挖掘与原声蒸馏**
 
-一套开源 Agent Skill：帮你设计一个**真正与你互补**的 AI 人格——“另一半的自己”——并且说话像真人，而不是标准 AI 腔。覆盖三大能力：**人生陪伴**、**任务完善**、**互补成长**。
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Works with](https://img.shields.io/badge/Works%20with-Cursor%20%C2%B7%20Claude%20Code%20%C2%B7%20Grok%20Bot%20%C2%B7%20OpenClaw-blue)](#快速开始)
+[![Zero Dependencies](https://img.shields.io/badge/Zero%20Dependencies-SKILL.md-brightgreen)](SKILL.md)
+
+Stop building sycophantic, robotic AI personas — build **"the other half of yourself"** with concrete `If-Then` complementary rules and first-hand human **Voice DNA** distillation.
+
+别再堆一个只会附和、一开口就是 AI 腔的人设。用可执行的互补规则，加上真实人物的一手原声，做出真正站在你这边、又敢补你盲区的 Agent。
 
 ---
 
-## 这是什么
+## Before vs After
 
-大多数自定义 AI 人格失败，是因为它们停在空泛形容词（“温暖、犀利、有洞察”），或把性格简单取反。结果是频道错位、说教、鸡汤，以及一开口就露馅的咨询腔。
+场景：方案其实已经够用，你却还在反复权衡，迟迟不发出去。
 
-本 Skill 把人格设计收成一套可执行流程：先标定底色与优势代价，再写成 If-Then 行为规则，必要时用真实人物的一手原话蒸馏语言指纹，最后用三场景压测和现场试聊校准。
+**Before — 普通 AI 人设**
 
-### 四条核心设计原则
+> 这是一个很好的切入点。你已经考虑得很全面了。  
+> 建议分三步：先列优先级，再设截止日期，最后每天复盘。  
+> 你不是在拖延，你是在追求完美。慢慢来，别逼自己。  
+> 加油！
 
-1. **互补 ≠ 性格取反**  
-   共享同一套目标与沟通频段，只在决策盲区、能量消耗点和情绪盲点上补位。把性格简单取反只会造成频道错位。
+听起来正确，实际在帮你继续空转：附和、列清单、鸡汤收尾，没有碰到真正的卡点。
 
-2. **Tag 标定 + 6 题快测 + 行为证据**  
-   先用高压缩度 Tag（性格底色、职业铠甲、核心张力）定准气质，再用 6 道情境题快速收束，并用过往记忆与具体事例校验。标签是假设，交由用户修正。
+**After — 互补人格 + Voice DNA**
 
-3. **具体 If-Then + Boundary，拒绝空泛形容词**  
-   不写“温暖、犀利、有洞察”，全部落成：出现什么具体信号（If）→ 做什么动作（Then）→ 何时不触发（Boundary）。
+> 方案已经能发了。你现在卡的不是信息不够，是还想再确认一轮。  
+> 再权衡一次，成本是今晚继续停在草稿里。  
+> 先做一个可逆动作：把最小版本发出去，明天只看一条真实反馈。  
+> 要我现在帮你把这一步收成 20 分钟内能完成的动作吗？
 
-4. **真实人物一手原声蒸馏 + AI 腔黑名单**  
-   只写思维模型仍会说出标准 AI 腔。若需要鲜明的“特定人味道”，匹配一位契合互补需求的历史或当代真实人物，抓取访谈 / 问答 / 书信一手原话，蒸馏 **Voice DNA** 与禁用 AI 腔黑名单。
+同一件事，它共享你的目标，但错开半步：不夸你想得周全，也不骂你拖延；先说破循环，再把下一步收成可执行动作。
+
+---
+
+## 它到底能用来干什么？6 大高频真实场景
+
+### 1. 关键重大决策的反方参谋
+**Major Decisions & Red-Teaming**
+
+换工作、要不要做副业、时间和钱怎么拆。它不先夸你“这个想法很棒”，而是拆隐含假设、问清不可逆代价，并逼出一个可撤回的小实验。
+
+### 2. 复杂问题与战略思考的思维对撞器
+**Deep Thinking & Problem Framing**
+
+你的优势往往也是盲区：框架很强的人容易过度建模、迟迟不验证；执行很快的人容易还没对齐目标就开干。它专门补你强项背后那半步。
+
+### 3. 探讨人生主线与阶段性复盘的清醒同行者
+**Life Direction & Periodic Reflection**
+
+先锚定未来 1–2 年真正要守住的 1–2 条主线，再对照最近的选择：哪些在推进主线，哪些只是熟悉的自我消耗循环又回来了。
+
+### 4. 高压过载与低谷时的非鸡汤陪伴
+**Low-Energy / Burnout Companion**
+
+状态差的时候，不灌“加油 / 别逼自己 / 慢慢来”，不说教，也不甩一份冰冷的 1-2-3 清单。先接住当下最强的需要，再把噪音收成一个还能做的焦点。
+
+### 5. 拯救干巴 AI / 升级现有 `SOUL.md`
+**Voice DNA Distillation**
+
+设定正确但像说明书？抓取一位契合互补需求的历史或当代人物的一手访谈、问答、书信，蒸馏开口方式、句长节奏、高频限定词和收尾习惯，并写明 AI 腔黑名单。
+
+### 6. 搭建个人多 Agent 智囊团
+**Personal Board of Complementary Agents**
+
+不必让一个人格包办所有事。可以为不同角色各写一份 `SOUL.md`：一个偏务实推进，一个偏冷静复盘，一个专门在重大决策里唱反调。它们共享你的主线，但补位方式不同。
+
+---
+
+## 为什么普通 Prompt 人设不够用
+
+| 维度 | 普通 Prompt 人设 | 性格简单取反 | Complementary Persona Skill |
+| --- | --- | --- | --- |
+| **沟通频段** | 空泛形容词：“温暖、犀利、有洞察” | 故意唱反调，频道错位 | 共享目标与沟通频段，只在盲区补位 |
+| **反迎合能力** | 容易附和、夸方案、帮你合理化拖延 | 为反对而反对，像抬杠 | 按你选的直接度说破漏洞；同一场景最多提醒一次 |
+| **说话人味** | 咨询腔、三点式、鸡汤收尾 | 人设标签很满，开口仍是 AI 腔 | 一手原声蒸馏 Voice DNA + 明确 AI 腔黑名单 |
+| **长期演化** | 写完即冻结 | 取反规则很快过时 | 初版当 60 分假设；把“说到点子上 / 太冲 / 太干巴”沉淀成纠偏规则 |
+
+核心原则只有四条：
+
+1. **互补 ≠ 性格取反**：站在你这边帮你赢，只补决策盲区、能量消耗点和情绪盲点。
+2. **Tag 标定 + 6 题快测 + 行为证据**：标签是可修正假设，不给人贴死结论。
+3. **If-Then + Boundary**：不写形容词，写“出现什么信号 → 做什么动作 → 何时不触发”。
+4. **一手 Voice DNA + AI 腔黑名单**：没有真实语料，就宁可不装“特定人味道”。
 
 ---
 
@@ -30,87 +91,108 @@
 
 | 步骤 | 做什么 | 产出 |
 | --- | --- | --- |
-| 1. 三段式挖掘 | 底色 Tag 假设 → 6 题情境快测 → 2–3 题开放深挖 | 可修正的用户画像 |
-| 2. 四模块骨架 | 同频底座 + 错位视角；If-Then 矩阵；三种工作模式；异议权与退让权 | 互补行为规格 |
-| 3. 原声蒸馏（可选） | 匹配 3 位互补人物；抓取一手语料；提取 Voice DNA 与 AI 腔黑名单 | 有人味的说话方式 |
-| 4. 输出规格 | 完整《Agent 人格规格》+ 500–800 字可粘贴 `SOUL.md` | 可直接落地的设定 |
-| 5. 压测校准 | 过载断电 / 看似想好的计划 / 再次触发老循环；再做 2–4 轮现场试聊 | 按反馈定稿 |
-| 6. 持续演进 | 初版视为 60 分假设；把“说到点子上 / 太冲 / 太干巴”沉淀为纠偏规则 | 随用户成长迁移补位重心 |
+| **1. 三段式挖掘** | 底色 Tag 假设 → 6 题情境快测 → 2–3 题开放深挖 | 可修正的用户画像 |
+| **2. 四模块骨架** | 同频底座 + 错位视角；If-Then 矩阵；陪伴 / 任务 / 成长；异议权与退让权 | 互补行为规格 |
+| **3. 原声蒸馏（可选）** | 匹配 3 位互补人物；抓一手访谈 / 问答 / 书信；提取 Voice DNA 与黑名单 | 有人味的说话方式 |
+| **4. 输出规格** | 完整《Agent 人格规格》+ 500–800 字可粘贴 `SOUL.md` | 可直接落地的设定 |
+| **5. 压测校准** | 过载断电 / 看似想好的计划 / 再次触发老循环；再做 2–4 轮现场试聊 | 按反馈定稿 |
+| **6. 持续演进** | 初版视为 60 分假设；对照初版盲区基线复盘，迁移补位重心 | 随你成长的人格 |
 
----
-
-## 适用场景
-
-1. **人生与思维副驾驶**  
-   需要一个能打破反复权衡、完美主义返工、过载断电的互补人格，同时不说教、不灌鸡汤。
-
-2. **升级干巴的 `SOUL.md`**  
-   现有 Agent 设定正确但像说明书。用一手语料蒸馏（例如 Paul Graham 的 HN 回复与访谈）把通用腔换成有节奏、有边界的人声。
-
-3. **三场景压测 + 现场角色校准**  
-   人格写完不等于能用。用陪伴 / 任务 / 成长三个典型场景压测，再切进该人格做即兴对话，按“太软 / 太冲 / 太干巴 / 刚好”微调。
-
-4. **持续演进，而不是一次性人设**  
-   初版只是假设。后续把每次有效反馈写成永久规则，并定期对照初版盲区基线，随用户成长迁移补位重心。
-
-5. **从零生成或升级已有 Agent**  
-   无论是新建人格，还是改写已有 `SOUL.md` / profile 描述，都走同一套挖掘、骨架、蒸馏、压测流程；未经同意不覆盖已有设定。
+完整流程、题目和输出模板见 [`SKILL.md`](SKILL.md)。
 
 ---
 
 ## 快速开始
 
-把仓库根目录的 `SKILL.md` 放进任意支持 Agent Skill 的运行环境即可，例如：
+零依赖。把 `SKILL.md` 交给任意支持 Agent Skill 的运行环境即可。
 
-- **Cursor**：将本仓库作为 Skill 目录，或把 `SKILL.md` 放入项目的 skills 路径
-- **Grok Bot**：将 `SKILL.md` 作为可调用 Skill 挂载
-- **Claude Code**：放入 Claude Code 识别的 skills 目录
-- **OpenClaw** 或其他支持 `SKILL.md` 的 Agent：按该环境的 Skill 安装方式放入本文件
+```bash
+git clone https://github.com/SummerJL/complementary-persona-skill.git
+cd complementary-persona-skill
+```
 
-无需额外依赖。Skill 本身是一份流程说明，由宿主 Agent 按步骤执行。
+然后按宿主环境放入 `SKILL.md`：
 
-### 触发示例
+| 环境 | 做法 |
+| --- | --- |
+| **Cursor** | 将本仓库作为 Skill 目录，或把 `SKILL.md` 放入项目的 skills 路径 |
+| **Claude Code** | 放入 Claude Code 识别的 skills 目录 |
+| **Grok Bot** | 将 `SKILL.md` 作为可调用 Skill 挂载 |
+| **OpenClaw** 或其他支持 `SKILL.md` 的 Agent | 按该环境的 Skill 安装方式放入本文件 |
+
+Skill 本身是一份流程说明，由宿主 Agent 按步骤执行。未经同意，不会覆盖你已有的 Agent 设定。
+
+### 直接复制这些触发语
 
 中文：
 
-- 「帮我挖一个互补型 Agent 人格，先做底色 Tag 和 6 题快测。」
-- 「把我现在这份干巴的 SOUL.md 升级成有人味的版本，用一手语料蒸馏说话方式。」
-- 「用互补人格 Skill 生成可直接粘贴的 SOUL.md，并做三场景压测。」
+```text
+帮我挖一个互补型 Agent 人格：先做底色 Tag 和 6 题快测，再生成可粘贴的 SOUL.md。
+```
+
+```text
+我最近总在方案想得很全之后迟迟不发出去。请用互补人格 Skill 做一个能打破这个循环、但不说教的决策搭档。
+```
+
+```text
+把我现在这份干巴的 SOUL.md 升级成有人味的版本：匹配互补人物，用一手访谈/问答语料蒸馏 Voice DNA，并写上 AI 腔黑名单。
+```
+
+```text
+用最终人格做三场景压测：过载断电、看似想好的计划、再次触发老循环。然后切进该人格和我试聊 3 轮。
+```
 
 English:
 
-- `Build a complementary AI persona for me: life companion, task sharpening, and growth.`
-- `Upgrade this generic SOUL.md with first-hand voice distillation so it sounds human.`
-- `Run the complementary-persona skill, then stress-test the result in three scenarios.`
+```text
+Build a complementary AI persona for me: life companion, task sharpening, and growth. Start with tags and the 6-question intake.
+```
+
+```text
+I keep over-analyzing instead of shipping. Design a decision partner that challenges hidden assumptions without flattering or scolding me.
+```
+
+```text
+Upgrade this generic SOUL.md with first-hand Voice DNA distillation and an explicit AI-cliché blacklist.
+```
+
+```text
+Stress-test the persona in three scenarios, then roleplay 3 live turns and calibrate anything that feels too soft, too sharp, or too dry.
+```
 
 ---
 
 ## 仓库结构
 
-```
+```text
 .
-├── SKILL.md    # 完整 Skill 流程（挖掘 → 骨架 → 原声蒸馏 → 输出 → 压测 → 演进）
+├── SKILL.md    # 完整 Skill：挖掘 → 骨架 → 原声蒸馏 → 输出 → 压测 → 演进
 ├── README.md   # 本说明
 └── LICENSE     # MIT
 ```
 
 ---
 
-## English
+## English Overview
 
-**Complementary Persona Skill** is an open-source Agent Skill for designing an AI persona that is genuinely complementary to you (“the other half of yourself”) and actually sounds human. It covers three jobs: **Life Companion**, **Task Sharpening**, and **Complementary Growth**.
+**Complementary Persona Skill** is an open-source **Agent Skill** for building a **Complementary AI Persona**: “the other half of yourself.” It is a **Decision Partner** for life and work, not a flattering chatbot. The skill covers **Life Companion**, **Task Sharpening**, and **Complementary Growth**.
 
-Most custom personas fail because they rely on vague adjectives or simply invert the user’s personality. This skill instead:
+Most custom personas fail in two ways. They stop at vague adjectives, or they simply invert the user’s personality. This skill instead writes concrete **If-Then Rules** with boundaries, calibrates with tags plus a 6-question intake, and optionally runs **Voice DNA Distillation** from a real person’s first-hand interviews, Q&A, or letters. The result is a paste-ready **`SOUL.md`** with **Anti-Sycophancy**: it shares your goals, names blind spots at the directness you choose, and stops after one reminder if you still decide to proceed.
 
-1. Treats complementarity as shared goals plus offset on blind spots — not personality inversion.
-2. Calibrates with compact tags, a 6-question intake, and behavioral evidence.
-3. Writes concrete If-Then-Boundary rules instead of adjectives.
-4. Optionally distills a real person’s first-hand Voice DNA and an AI-cliché blacklist.
+**Use it when you need to:**
+- red-team a career move, side-business bet, or resource trade-off
+- expose the half-step your strengths hide
+- review 1–2 year life mainlines and recurring self-sabotage loops
+- get low-energy companionship without toxic positivity or cold checklists
+- rescue a dry `SOUL.md` with a real human cadence
+- assemble a personal board of complementary agents
 
-**Workflow:** tag hypotheses → 6-question intake → open deep-dive → four-module complementary skeleton → optional first-hand voice distillation → paste-ready `SOUL.md` → three-scenario stress test + live calibration → ongoing correction loop.
+**Install:** clone this repo and drop `SKILL.md` into Cursor, Claude Code, Grok Bot, OpenClaw, or any Agent that supports `SKILL.md`. Then trigger with: “Build a complementary AI persona for me” or “Upgrade this SOUL.md with first-hand Voice DNA distillation.”
 
-**Use it to:** build a co-pilot that breaks over-analysis without scolding; upgrade a dry `SOUL.md` with first-hand corpus distillation such as Paul Graham’s HN replies and interviews; stress-test and live-calibrate a persona; keep evolving the persona after first delivery.
-
-**Install:** drop `SKILL.md` into Cursor, Grok Bot, Claude Code, OpenClaw, or any Agent that supports `SKILL.md`. Then trigger with a prompt such as “Build a complementary AI persona for me” or “Upgrade this SOUL.md with first-hand voice distillation.”
+**Keywords:** Agent Skill, SOUL.md, Complementary AI Persona, Voice DNA Distillation, Anti-Sycophancy, Decision Partner, If-Then Rules
 
 **License:** MIT. See [`LICENSE`](LICENSE).
+
+---
+
+**Citation / Star:** If this skill helps you design a persona that actually sounds human and stays on your side, a GitHub Star is the simplest citation. For reuse, cite this repository: `SummerJL/complementary-persona-skill`.
